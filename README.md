@@ -1,6 +1,6 @@
 # 狼人杀 Agent Team 游戏系统 (Werewolf AI Team) — v3.4
 
-这是一个基于 **CLAUDE CLI Agent Teams** 功能构建的高度拟真狼人杀游戏系统。系统由 1 个“上帝”（主持人）Agent 和 9 个具有独立人格的“玩家”Agent 组成，能够自主完成角色分配、夜晚行动、白天讨论、投票放逐等完整游戏流程。
+这是一个基于 **Claude Code Agent Teams** 功能构建的高度拟真狼人杀游戏系统。系统由 1 个“上帝”（主持人）Agent 和 9 个具有独立人格的“玩家”Agent 组成，能够自主完成角色分配、夜晚行动、白天讨论、投票放逐等完整游戏流程。
 
 ## 🌟 核心特性
 
@@ -29,8 +29,8 @@ werewolf/
 
 ## 🎮 如何开始
 
-1. **环境准备**: 确保已安装最新版 CLAUDE CLI，并开启了 Agent Teams 实验性功能（`CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1`）。
-2. **启动命令**: 在项目根目录下，对 CLAUDE CLI 输入以下指令：
+1. **环境准备**: 确保已安装最新版 Claude Code，并开启了 Agent Teams 实验性功能（`CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1`）。
+2. **启动命令**: 在项目根目录下，对 Claude Code 输入以下指令：
    > “开始游戏” 或 “启动狼人杀”
 3. **上帝就位**: 上帝 Agent 会自动按照 `.claude/god_prompt.md` 初始化团队，分配角色并开始游戏。
 
@@ -57,4 +57,4 @@ werewolf/
 - **清理**: 游戏结束后，上帝会自动执行 `TeamDelete` 以清理 Agent 资源。
 
 ---
-*Powered by CLAUDE CLI & Agent Teams*
+*Powered by Claude Code & Agent Teams*
